@@ -1,0 +1,252 @@
+/* Base Styles */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #0B0B1A;
+  color: white;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* Secondary Navigation */
+.secondary-nav-container {
+  max-width: 800px;
+  margin: 32px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.secondary-nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: #4b5563;
+  border-radius: 6px;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 800px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.secondary-nav-link {
+  display: block;
+  text-align: center;
+  padding: 8px 24px;
+  color: white;
+  text-decoration: none;
+  flex: 1;
+  transition: background-color 0.3s;
+}
+
+.secondary-nav-link:hover {
+  background-color: #374151;
+  border-radius: 4px;
+}
+
+.secondary-nav-link.active {
+  border-bottom: 3px solid #facc15;
+  border-radius: 10px;
+}
+
+.post-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: white;
+  color: black;
+  height: 2.4rem;
+  border-radius: 6px;
+  padding: 8px 24px;
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.post-btn:hover {
+  background-color: #e5e7eba1;
+}
+
+/* Cards Grid */
+.cards-grid {
+ display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(600px, 1fr)); /* aumenta o mínimo dos cards */
+  gap: 20px;
+  max-width: 100%; /* limite mais realista e centralizado */
+  margin: 0 auto;
+  padding: 20px;
+  justify-content: center;
+  position: relative;
+}
+
+  
+@media (min-width: 840px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  height: 350px; /* ou o tamanho que preferir */
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  object-fit: cover;
+  height: 350px; /* antes era 350px */
+  width: 100%; /
+
+}
+ 
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+
+}
+
+.card a:hover{
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  zoom: 2.%;
+}
+.user-avatar.bg-pink {
+  background-color: #f472b6;
+  color: black;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-left: 10px;
+  position: relative;
+}
+.user-avatar.bg-yellow{
+  background-color: yellow;
+  color: #000000;
+  margin-top: 10px;
+  margin-left: 10px;
+  position: relative;
+
+}
+.user-avatar.bg-blue{
+  background-color: rgb(71, 181, 255);
+  color: #000000;
+  margin-top: 10px;
+  margin-left: 10px;
+  position: relative;
+
+}
+.user-avatar.bg-cyan {
+  background-color: #22d3ee;
+  color: black;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-left: 10px;
+  position: relative;
+}
+
+.username {
+  color: rgb(0, 0, 0);
+  margin-top: 10px;
+  
+}
+
+.card-content h2 {
+  color: rgb(255, 255, 255);
+  border: 1px black;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 4px;
+  margin-top: 200px;
+  margin-left: 20px;
+  position: relative;
+}
+
+.card-content p {
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.625;
+  max-width: 90%;
+  margin-left: 20px;
+}
+
+.card-footer {
+  margin-top: 1px;
+  position: relative;
+  align-items: center;
+  gap: 32px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  font-weight: 400;
+  margin-left: 420px;
+}
+
+.comment-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: rgb(255, 255, 255);
+  font-size: 1.5rem;
+  cursor: pointer;
+
+  position: relative;
+}
+
+.votes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.votes span {
+  font-size: 18px;
+}
+
+.card-arrow {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  color: rgb(0, 0, 0);
+  font-size: 32px;
+  cursor: pointer;
+  user-select: none;
+  
+}
+.card-arrow:hover{
+ color: rgba(0, 0, 0, 0.562);
+ font-size: 100px;
+ transition: 0.4s;
+ margin-left: 100;
+}
+
+.secondary-nav-link {
+  transition: all 0.3s ease;
+}
+
+.secondary-nav-link.active {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.secondary-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}

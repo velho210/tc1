@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doações</title>
+    <a href="header.html"></a>
+    <link rel="stylesheet" href="assets/style/css/nav.css"> 
+    
+    <style>
+        body{
+            background-color: #0B0B1A;
+        }
+        .pix{
+            display: flex;
+            background-color: rgb(27, 37, 80);
+            border-radius: 10px;
+            margin-top: 200px;
+            margin-left: 25%;
+            margin-right: 25%;
+            height: 400px;
+            opacity: 1;
+            transition: opacity 0.5s ease;
+        }
+        img{
+            margin-top: 25px;
+            margin-left: 25px;
+            position: fixed;
+        }
+        .t1 {
+              position: absolute;
+              margin-top: 9%;
+              margin-left: 22%;
+              color: rgb(255, 255, 255);
+              font-size: 18px
+            }
+
+        .t2 {
+              position: absolute;
+              margin-top: 15%;
+              margin-left: 22%;
+              color: rgb(255, 255, 255);
+              font-weight: bold;
+              font-size: 18px
+            }
+            .cod{
+                margin-top: 100px;
+                position: relative;
+                width: 25% ;
+                height: 12%;
+                border-radius: 10px;
+                border: none;
+                margin-left: 420px;
+                display: flex;
+            }
+            .bot{
+                margin-right: 10px;
+                position: relative;
+                margin-left: 10px;
+                margin-top: 17px;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 16px;
+            }
+            .im{
+                margin-top: 7px;
+                position: relative;
+                margin-left: 10px;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="pix">
+        <img src="https://loja.dotter.com.br/produtos/qrcode-pix/image/qrcode-pix-void-1-uni.webp" alt="" height="350px" width="350px">
+        <p class="t1">Abra seu aplicativo bancário de preferência e escaneie o QR Code<br> exibido na tela para continuar com o pagamento. Caso prefira, você<br> também pode copiar o código Pix utilizando o botão abaixo e colá-lo<br> diretamente no campo de pagamento do seu banco.</p>
+        <p class="t2">Após a doação , seu pix será confirmado automaticamente.<br> Qualquer dúvida, entre em contato com nosso suporte .</p>
+        <button class="cod"> <p class="bot">COPIAR CODIGO PIX</p> <img class="im" src="https://cdn-icons-png.flaticon.com/512/77/77205.png" alt="" width="30px" height="30px"></button>
+        
+    </div>
+    <script src="assets/style/js/nav.js"></script>
+</body>
+</html>
